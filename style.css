@@ -16,7 +16,9 @@ header {
   background-color: rgb(255, 255, 255);
   border-radius: 20px;
 }
-
+html{
+  scroll-behavior: smooth;
+}
 body {
   overflow-x: hidden;
 }
@@ -163,6 +165,7 @@ body {
 .seccond-section {
   display: flex;
   justify-content: space-between;
+  direction: rtl;
 }
 
 
@@ -177,7 +180,6 @@ body {
   height: 40px;
   border-radius: 7px;
   border: none;
-  cursor: pointer;
 }
 
 .recomend-text {
@@ -417,91 +419,95 @@ footer {
 }
 
 .shop-sign-ham {
-  display:flex;
-  direction: rtl;
+  display: flex;
+  /* روی موبایل زیر هم قرار بگیرند */
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
   padding: 20px;
-  gap: 15px;
-  width: 200px;
   box-sizing: border-box;
 }
 
 .shop-sign-ham button {
-  width: auto;
-  min-width: 150px;
+  width: 100%;
+  max-width: 300px;
   height: 40px;
   border-radius: 7px;
   border: none;
   padding: 0 20px;
   cursor: pointer;
   transition: 0.3s ease;
-}
-
-.shop-sign-ham button:hover {
-  background-color: #e0e0e0;
-}
-
-
-
-.shop-sign-ham button {
-  width: 150px;
-  height: 40px;
-  border-radius: 7px;
-  border: none;
-}
-
-.links-ham {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  direction: ltr;
-  width: 100%;
-  padding: 20px;
-  margin: auto -100px;
   box-sizing: border-box;
-
-}
-.links-ham ul li a{
-  text-decoration: none;
-  list-style: none;
-}
-.links-ham ul li {
-  border-radius: 10px;
-  border: 2px solid gray;
-  padding: 10px 20px;
-  text-align: center;
-  width: auto;
-  min-width: 150px;
-  transition: 0.3s ease;
-  cursor: pointer;
 }
 
-.links-ham ul li:hover {
-  background-color: #f0f0f0;
-}
+@media (max-width: 768px) {
+  /* ... کدهای قبلی ... */
 
-.links-ham ul li {
-  border-radius: 10px;
-  border: 2px solid gray;
-  padding: 10px;
-  text-align: center;
-}
+  .hamburger-menu {
+    display: none;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    border-radius: 20px;
+    transition: .3s ease;
+    padding: 20px 0;
+    /* فاصله از بالا و پایین */
+    box-sizing: border-box;
+    /* حذف margin: auto auto; که باعث مشکل می‌شد */
+  }
 
-.links-ham ul {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 20px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  width: 100%;
+  /* وقتی منو باز می‌شود (کلاس active) */
+  .hamburger-menu.active {
+    display: flex;
+    /* یا display: block; */
+    flex-direction: column;
+  }
+
+  .links-ham {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    margin: 0;
+    /* حذف margin منفی که باعث بیرون‌زدگی می‌شد */
+    box-sizing: border-box;
+  }
+  .links-ham ul li a{
+    text-decoration: none;
+    color: black;
+  }
+  .links-ham ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+
+  .links-ham ul li {
+    border-radius: 10px;
+    border: 2px solid gray;
+    padding: 10px 20px;
+    text-align: center;
+    width: 80%;
+    /* عرض کمتر از ۱۰۰ برای زیبایی */
+    max-width: 300px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    box-sizing: border-box;
+  }
 }
 
 
 
 .hamburger-menu {
   display: none;
+
   transition: .3s ease;
   text-align: center;
   align-items: center1;
@@ -682,6 +688,8 @@ footer {
     position: relative;
   }
 
+
+
   .shop-sign,
   .links {
     display: none;
@@ -694,6 +702,7 @@ footer {
     border-radius: 20px;
     transition: .3s ease;
     margin: auto auto;
+    border-bottom: 2px solid gray;
   }
 
 
