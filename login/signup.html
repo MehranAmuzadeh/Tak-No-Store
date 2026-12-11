@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود / ثبت نام</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+    <div class="first-card">
+        <div class="top">
+            <p>خوش آمدید</p>
+            <h1>ورود به حساب کاربری</h1>
+            <p style="color:  gray;">اطلاعات حساب خود را وارد کنید تا ادامه دهید.</p>
+        </div>
+        <form action="">
+            <Label for="email">
+                <span>ایمیل یا شماره موبایل</span>
+                <div class="email"><i class="fa-regular fa-envelope"></i><input id="email" type="email"
+                        placeholder="example@gmail.com" required></div>
+            </Label>
+            <label for="password">
+                <span style="pad: 10px;">رمز عبور</span>
+                <div class="password"><i class="fa-solid fa-lock"></i><input id="password" type="password"
+                        placeholder="حداقل 8 کاراکتر" required><span><i class="fa-solid fa-eye-slash"></i></span></div>
+            </label>
+            <div class="checkbox-forgot">
+                <label for="check" class="check">
+                    <span><input type="checkbox" id="check"></span>
+                    مرا به خاطر بسپار
+                </label>
+                <a href="#" id="forgot-password">فراموشی رمز؟</a>
+            </div>
+            <button class="singIn" type="submit"> ورود به حساب <i class="fa-solid fa-arrow-left-long"></i> </button>
+        </form>
+        <div class="line">
+            <hr style="width: 200px;">
+            یا
+            <hr style="width: 200px;">
+        </div>
+        <button type="submit" class="google" id="google">ادامه با حساب گوگل <span><i
+                    class="fa-brands fa-google"></i></span></button>
+        <div class="footer">
+            <p>هنوز حساب ندارید؟</p>
+            <p><a href="#" id="signIn">ثبت نام کنید</a></div>
+        </div>
+    </div>
+    <script src="signup.js"></script>
+</body>
+
+</html>

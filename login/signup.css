@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    /* رنگ پایه مشکی */
+    background-color: #0a0a0a;
+    color: #fff;
+    display: flex;
+
+    /* ایجاد هاله‌های نور در گوشه‌ها */
+    background-image:
+        /* هاله در گوشه بالا سمت راست */
+        radial-gradient(circle at top right, rgba(0, 255, 128, 0.15), transparent 40%),
+        /* هاله در گوشه پایین سمت چپ */
+        radial-gradient(circle at bottom left, rgba(0, 255, 128, 0.1), transparent 40%),
+        /* یک هاله بسیار محو در گوشه بالا سمت چپ برای زیبایی */
+        radial-gradient(circle at top left, rgba(0, 255, 128, 0.05), transparent 30%);
+
+    /* برای اینکه پس‌زمینه کل صفحه را بپوشاند */
+    min-height: 100vh;
+    margin: 0;
+}
+
+.first-card {
+    border: 1px solid black;
+    box-shadow: 0 0 8px 8px rgb(22, 27, 20);
+    place-self: center;
+    display: grid;
+    direction: rtl;
+    justify-content: center;
+    align-items: center;
+    width: 582px;
+    height: 762px;
+    padding: 10px 64px;
+    border-radius: 20px;
+    background-color: #000000d2;
+    margin: auto auto;
+}
+
+.top p {
+    color: #24E985;
+}
+
+.password {
+    width: 430px;
+    height: 56px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #1b2219d2;
+    box-shadow: 0 0 4px 4px #313f2dd2;
+}
+
+.password input,
+.email input {
+    border: none;
+    background-color: transparent;
+    width: 300px;
+    height: 40px;
+    outline: none;
+    color: #fff;
+}
+
+.email input {
+    width: 350px;
+    direction: ltr;
+}
+
+.password:focus-within i,
+.email:focus-within i {
+    color: #24E985;
+
+}
+
+.password:focus-within,
+.email:focus-within {
+    box-shadow: 0 0 4px 4px #4a6e40;
+    transition: .3s ease;
+}
+
+form {
+    display: grid;
+    gap: 20px;
+    padding: 10px;
+}
+
+form label span {
+    padding: 10px;
+    gap: 10px;
+    display: flex;
+}
+
+.email {
+    width: 430px;
+    height: 56px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    direction: rtl;
+    background-color: #1b2219d2;
+    box-shadow: 0 0 4px 4px #313f2dd2;
+}
+
+.email input:focus {
+    border: none;
+}
+
+
+.checkbox-forgot {
+    display: flex;
+    padding: 20px;
+    direction: rtl;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+
+.checkbox-forgot a {
+    color: #24E985;
+    text-decoration: none;
+
+}
+
+.check {
+    display: flex;
+    text-align: center;
+    align-items: center;
+
+}
+
+.singIn {
+    width: 430px;
+    height: 56px;
+    border-radius: 15px;
+    background-color: #24E985;
+
+}
+
+.line {
+    padding: 20px;
+    display: flex;
+}
+
+.google {
+    width: 430px;
+    height: 56px;
+    border-radius: 15px;
+}
+
+.footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.footer p a {
+    color: #24E985;
+    text-decoration: none;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+    body {
+        /* 1. پس‌زمینه و رنگ‌ها (همان‌طور که قبلاً داشتید) */
+        background-color: #0a0a0a;
+        color: #fff;
+        background-image:
+            radial-gradient(circle at top right, rgba(0, 255, 128, 0.15), transparent 40%),
+            radial-gradient(circle at bottom left, rgba(0, 255, 128, 0.1), transparent 40%),
+            radial-gradient(circle at top left, rgba(0, 255, 128, 0.05), transparent 30%);
+
+        /* 2. تنظیمات چیدمان (وسط‌چین کردن) */
+        margin: 0;
+        min-height: 100vh;
+        /* حداقل ارتفاع کل صفحه */
+        display: flex;
+        justify-content: center;
+        /* وسط افقی */
+        align-items: center;
+        /* وسط عمودی */
+        padding: 20px;
+        /* فاصله امن از لبه‌های صفحه */
+        box-sizing: border-box;
+        /* جلوگیری از بیرون‌زدگی به خاطر پدینگ */
+        zoom: .89;
+        /* 3. اجازه دادن به اسکرول در صورت کوچک بودن صفحه */
+        overflow-y: auto;
+    }
+    .top{
+        padding: 20px;
+    }
+}
